@@ -16,20 +16,37 @@ Basically nxPascal is modular, consistencies are separated in different units. Y
 ## Units
 
 nxBass
+
 nxData
+
 nxDX? (not implemented)
+
 nxGame
+
 nxGL
+
 nxGLExtra
+
 nxGLUI
+
 nxGraph
+
 nxMath
+
 nxMath3D
+
 nxModel
+
 nxNetwork
+
 nxPath
+
 nxShaders
+
 nxSound
+
 nxStrings
+
 nxTypes
+
 nxUI
